@@ -1,0 +1,20 @@
+REACT
+props (properties) = information about user interface that get passed down from high
+level properties to smaller components
+state = representing the status of the information you are presenting to the user
+
+NextJS
+- two types of routers for page requests
+(1) pages routers
+(2) app routers (new)
+
+Client side =   code that runs in the users browser
+Server side =   runs on a remote computer (the server) before anything reaches the users
+                browser. When you request a page, the server processes the request, run code
+                accesses the database, and send back the finished html to your browser.
+
+
+Python back-end
+- Django (heavyweight)
+- Flask (micro-framework)
+- FastAPI
